@@ -1,8 +1,12 @@
 # QA Playwright Framework
 
-Automation testing framework developed with **Playwright** and **TypeScript**, following the **Page Object Model (POM)** design pattern.
+A UI automation testing framework built with **Playwright** and **TypeScript**, following the **Page Object Model (POM)** design pattern.
 
-## 🚀 Technologies
+This project was created to practice modern QA Automation techniques, improve test maintainability and build a scalable automation framework.
+
+---
+
+# 🚀 Technologies
 
 - Playwright
 - TypeScript
@@ -12,42 +16,75 @@ Automation testing framework developed with **Playwright** and **TypeScript**, f
 
 ---
 
-## 📁 Project Structure
+# 📁 Project Structure
 
 ```text
-QA_Playwright/
+QA_Playwright_Framework/
 │
 ├── data/
-│   ├── users.ts
-│   └── checkoutData.ts
+│   ├── checkoutData.ts
+│   └── users.ts
 │
 ├── pages/
-│   ├── LoginPage.ts
-│   ├── InventoryPage.ts
 │   ├── CartPage.ts
-│   └── CheckoutPage.ts
+│   ├── CheckoutPage.ts
+│   ├── InventoryPage.ts
+│   └── LoginPage.ts
 │
 ├── tests/
+│   ├── checkout.spec.ts
 │   ├── login.spec.ts
-│   ├── remove-product.spec.ts
-│   └── checkout.spec.ts
+│   ├── logout.spec.ts
+│   ├── negative-login.spec.ts
+│   └── remove-product.spec.ts
 │
+├── README.md
 ├── playwright.config.ts
 ├── package.json
-└── README.md
+└── package-lock.json
 ```
 
 ---
 
-## ✅ Automated Tests
+# ✅ Automated Tests
 
 - Login
-- Remove Product from Cart
+- Invalid Login
+- Logout
+- Add Product
+- Remove Product
 - Complete Checkout Flow
 
 ---
 
-## ▶️ Running the Project
+# 🏗 Design Pattern
+
+This framework follows the **Page Object Model (POM)**.
+
+Benefits:
+
+- Better code organization
+- Easy maintenance
+- Reusable methods
+- Cleaner test cases
+- Separation between page logic and test logic
+
+---
+
+# 📂 Test Data
+
+Test data is stored separately from the test logic.
+
+Examples:
+
+- Users
+- Checkout Information
+
+This makes the framework easier to maintain and reuse.
+
+---
+
+# ▶️ Running the Project
 
 Install dependencies:
 
@@ -61,13 +98,13 @@ Run all tests:
 npx playwright test
 ```
 
-Run a specific test:
+Run a single test:
 
 ```bash
 npx playwright test tests/checkout.spec.ts
 ```
 
-Run with browser visible:
+Run tests with the browser visible:
 
 ```bash
 npx playwright test --headed
@@ -75,27 +112,50 @@ npx playwright test --headed
 
 ---
 
-## 🏗 Design Pattern
+# 📸 Test Reports
 
-This project follows the **Page Object Model (POM)** to improve:
+Playwright automatically generates HTML reports.
 
-- Code organization
-- Readability
-- Reusability
-- Maintenance
+Open the latest report with:
+
+```bash
+npx playwright show-report
+```
+
+Screenshots are automatically captured when a test fails.
 
 ---
 
-## 📌 Future Improvements
+# 🔮 Future Improvements
 
-- Logout test
-- Negative login tests
-- Screenshot on failure
-- GitHub Actions (CI/CD)
 - API Testing
+- GitHub Actions (CI/CD)
+- Fixtures
+- Environment Configuration
+- Dynamic Product Selection
+- Cross-browser execution in CI
+- Docker support
 
 ---
 
-## 👨‍💻 Author
+# 👨‍💻 Author
 
-Steve
+**Steve**
+
+GitHub:
+https://github.com/Sfm29
+
+---
+
+# 📌 Learning Goals
+
+This project was developed to improve practical knowledge of:
+
+- Playwright
+- TypeScript
+- Page Object Model
+- UI Test Automation
+- Git
+- GitHub
+- Test Organization
+- Automation Framework Design
