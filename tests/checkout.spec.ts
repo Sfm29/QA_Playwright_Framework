@@ -22,6 +22,8 @@ test('Checkout de um produto', async ({ page }) => {
         Users.standard.password
     );
 
+    await loginPage.verifyLoginSuccess();
+
     await inventoryPage.addBackpackToCart();
 
     await inventoryPage.openCart();

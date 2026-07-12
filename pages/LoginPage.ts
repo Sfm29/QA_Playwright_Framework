@@ -13,7 +13,17 @@ export class LoginPage {
         await this.page.locator('#password').fill(password);
         await this.page.locator('#login-button').click();
     }
-    
+
     async verifyLoginSuccess() {
-    await expect(this.page).toHaveURL(/inventory/);
+        await expect(this.page).toHaveURL(/inventory/);
+    }
+
+    async verifyLoginError() {
+
+    await expect(
+        this.page.locator('[data-test="error"]')
+    ).toBeVisible();
+
+}
+
 }

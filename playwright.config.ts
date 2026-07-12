@@ -20,6 +20,8 @@ export default defineConfig({
       slowMo: 700,
     },
 
+    screenshot: 'only-on-failure',
+
     trace: 'on-first-retry',
   },
 
