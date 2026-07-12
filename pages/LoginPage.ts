@@ -1,4 +1,4 @@
-import { Page } from '@playwright/test';
+import { Page, expect } from '@playwright/test';
 
 export class LoginPage {
 
@@ -13,5 +13,7 @@ export class LoginPage {
         await this.page.locator('#password').fill(password);
         await this.page.locator('#login-button').click();
     }
-
+    
+    async verifyLoginSuccess() {
+    await expect(this.page).toHaveURL(/inventory/);
 }
